@@ -4,6 +4,6 @@
 
 ![校园像素场景](public/assets/coherent/overview-sizhong.png)
 
-本仓库由 Aloraisalone 维护，基于 [MkaliezZ 的北京四中公开版](https://github.com/MkaliezZ/hyper-space-Beijing4zhong/tree/fac84a79834bf654372145f6d7e95881bd10e530) 建立。保留原项目的 [Apache 2.0 许可](LICENSE) 和 [著作权声明](NOTICE)。
+本仓库由 Aloraisalone 维护，基于北京四中公开版（提交 `fac84a7`）建立。保留原项目的 [Apache 2.0 许可](LICENSE) 和 [著作权声明](NOTICE)。
 
 当前已收录校园全景。后续将分批加入业务后端、四中场景、人物系统、测试和部署说明。
