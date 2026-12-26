@@ -4,6 +4,6 @@
 
 ![校园像素场景](public/assets/coherent/overview-sizhong.png)
 
-本仓库由 Aloraisalone 维护，基于北京四中公开版（提交 `fac84a7`）建立。保留原项目的 [Apache 2.0 许可](LICENSE) 和 [著作权声明](NOTICE)。
+本仓库由 Aloraisalone 维护，基于北京四中公开版（提交 `fac84a7`）建立。项目自有代码和原创素材采用 [MIT 许可证](LICENSE)，保留[著作权声明](NOTICE)。第三方组件的许可见[来源与许可](LICENSES.md)。
 
 当前已收录校园全景。后续将分批加入业务后端、四中场景、人物系统、测试和部署说明。

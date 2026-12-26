@@ -1,6 +1,6 @@
 # 来源与许可保留
 
-[NOTICE](NOTICE) 所列权利人授权公开的项目自有代码与原创素材按根目录的 Apache License 2.0 发布。以下组件及资料适用各自的许可或署名要求。
+[NOTICE](NOTICE) 所列权利人授权公开的项目自有代码与原创素材按根目录的 MIT 许可证 发布。以下组件及资料适用各自的许可或署名要求。
 
 - Hyper Dimension Base 的原始代码适用 [Base 的 MIT 许可证](base/LICENSE)。
 - 内嵌的 [Three.js](base/public/vendor/three/LICENSE)、[three-vrm](base/public/vendor/vrm/LICENSE)、[javascript-astar](src/vendor/javascript-astar/LICENSE) 和管理台依赖保留各自许可与声明。管理台的完整依赖声明见 [THIRD-PARTY-LICENSES.json](base/admin/THIRD-PARTY-LICENSES.json)。
