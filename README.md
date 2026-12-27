@@ -1,18 +1,47 @@
-# Hyper Space · 北京四中高中部
+# Hyper Space · Beijing No. 4 High School
 
-从三拱老校门进入北京四中高中部的立体像素校园。沿林荫道去六角教室上课，到老校长室看灰瓦校舍，或穿过操场找篮球队员。校园有 11 栋建筑、4 处室外地标、6 位虚构校园角色。
+Walk through the three arches of the old school gate and explore Beijing No. 4 High School in pixel art. Visit the hexagonal classrooms, follow the paths through the courtyard, or head to the basketball courts to meet the team.
 
-![校园像素场景](public/assets/coherent/overview-sizhong.png)
+![Isometric view of the school grounds, with the old gate, teaching courtyard and running track](public/assets/coherent/overview-sizhong.png)
 
-本仓库由 Aloraisalone 维护，基于北京四中公开版（提交 `fac84a7`）建立。项目自有代码和原创素材采用 [MIT 许可证](LICENSE)，保留[著作权声明](NOTICE)。第三方组件的许可见[来源与许可](LICENSES.md)。
+## Explore the campus
 
-## 本地游客预览
+The map connects **11 buildings and 4 outdoor landmarks**. Pick a destination on the map to read about it, or browse all 15 illustrations in the gallery. Six fictional characters have their own spots around campus.
 
-安装 Node.js 22.13 或更高版本，然后在仓库根目录运行以下命令。
+| Old school gate | Hexagonal classrooms | Former principal’s office |
+| :---: | :---: | :---: |
+| ![Old school gate](public/assets/coherent/portrait-main-gate-v1.png) | ![Hexagonal classrooms](public/assets/coherent/portrait-honeycomb-classrooms-v1.png) | ![Former principal’s office](public/assets/coherent/portrait-historic-office-v1.png) |
+
+## Run locally
+
+Install [Node.js](https://nodejs.org/) 22.13 or later. From the repository root, run the following commands.
 
 ```sh
 npm --prefix base ci --ignore-scripts --no-audit --no-fund
 npm start
 ```
 
-打开[北京四中校园](http://127.0.0.1:4294/)，选择人物，使用 WASD 或方向键移动。打开图鉴可查看全部 15 个地点。构建工具、回归测试和完整服务部署说明将分批加入。
+Open [the campus in your browser](http://127.0.0.1:4294/), choose a character and save your outfit. You can explore as a guest without an account.
+
+| Action | Controls |
+| --- | --- |
+| Walk | WASD or arrow keys |
+| Pan the map | Click and drag |
+| Inspect a place | Select a building or landmark |
+| Follow a route | Choose a destination and start the guided tour |
+
+## Characters
+
+Try one of four outfits or mix and match 44 parts. A camera, a basketball or a guide flag makes your character easy to spot from any direction.
+
+<img src="public/assets/avatars-sizhong/eight-view-board.png" alt="Four character outfits shown from eight directions" width="576">
+
+## Development
+
+Edit [the campus design](data/sizhong-design.mjs) to change buildings and landmarks. Rebuild the scene after geometry changes so the artwork, depth map and walking routes stay aligned.
+
+| Command | Purpose |
+| --- | --- |
+| `npm run build` | Generate campus data, scene tiles, portraits and character sprites |
+| `npm test` | Run the regression suite |
+| `npm run verify` | Check 210 routes between destinations and validate the scene files |
