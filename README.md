@@ -2,7 +2,7 @@
 
 Walk through the three arches of the old school gate and explore Beijing No. 4 High School in pixel art. Visit the hexagonal classrooms, follow the paths through the courtyard, or head to the basketball courts to meet the team.
 
-![Isometric view of the school grounds, with the old gate, teaching courtyard and running track](public/assets/coherent/overview-sizhong.png)
+![Isometric view of the school grounds, with the old gate, teaching courtyard and running track](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-Beijing4zhong@8da76d175d96ed60b6642a8aa1cde3788722cb17/public/assets/coherent/overview-sizhong.png)
 
 ## Explore the campus
 
@@ -10,7 +10,7 @@ The map connects **11 buildings and 4 outdoor landmarks**. Pick a destination on
 
 | Old school gate | Hexagonal classrooms | Former principal’s office |
 | :---: | :---: | :---: |
-| ![Old school gate](public/assets/coherent/portrait-main-gate-v1.png) | ![Hexagonal classrooms](public/assets/coherent/portrait-honeycomb-classrooms-v1.png) | ![Former principal’s office](public/assets/coherent/portrait-historic-office-v1.png) |
+| ![Old school gate](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-Beijing4zhong@8da76d175d96ed60b6642a8aa1cde3788722cb17/public/assets/coherent/portrait-main-gate-v1.png) | ![Hexagonal classrooms](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-Beijing4zhong@8da76d175d96ed60b6642a8aa1cde3788722cb17/public/assets/coherent/portrait-honeycomb-classrooms-v1.png) | ![Former principal’s office](https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-Beijing4zhong@8da76d175d96ed60b6642a8aa1cde3788722cb17/public/assets/coherent/portrait-historic-office-v1.png) |
 
 ## Run locally
 
@@ -34,7 +34,7 @@ Open [the campus in your browser](http://127.0.0.1:4294/), choose a character an
 
 Try one of four outfits or mix and match 44 parts. A camera, a basketball or a guide flag makes your character easy to spot from any direction.
 
-<img src="public/assets/avatars-sizhong/eight-view-board.png" alt="Four character outfits shown from eight directions" width="576">
+<img src="https://cdn.jsdelivr.net/gh/Aloraisalone/hyper-space-Beijing4zhong@8da76d175d96ed60b6642a8aa1cde3788722cb17/public/assets/avatars-sizhong/eight-view-board.png" alt="Four character outfits shown from eight directions" width="576">
 
 ## Development
 
